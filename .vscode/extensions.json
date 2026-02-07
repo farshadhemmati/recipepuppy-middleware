@@ -3,7 +3,7 @@
     "esbenp.prettier-vscode",
     "ms-azuretools.vscode-docker",
     "eamodio.gitlens",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "ms-vscode-remote.remote-containers"
   ]
 }
